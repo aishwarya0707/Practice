@@ -1,0 +1,19 @@
+Incident Escalation Guide
+
+Priority P1 represents a complete production outage.
+The incident must be acknowledged within 15 minutes.
+
+Priority P2 represents a major functionality failure.
+The incident must be acknowledged within 30 minutes.
+
+Priority P3 represents an issue affecting limited users.
+The incident must be acknowledged within 4 hours.
+
+Priority P4 represents a minor issue or general request.
+The incident must be acknowledged within 1 business day.
+
+Incidents involving incorrect payments or potential
+financial loss require human review before closure.
+
+Support engineers must document the root cause
+and resolution before closing an incident.

@@ -1,0 +1,17 @@
+Application Access Troubleshooting Guide
+
+Support engineers must have an active employee account
+and the appropriate application permissions.
+
+Error AUTH-401 indicates an authentication failure.
+Verify the credentials and check whether the account is active.
+
+Error AUTH-403 indicates insufficient permissions.
+Request the required access through the IT access portal.
+
+Multi-factor authentication is mandatory.
+
+Accounts are locked after 5 consecutive failed login attempts.
+
+Locked accounts can be recovered using the self-service
+password reset portal.

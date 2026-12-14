@@ -1,0 +1,16 @@
+Claim Validation Guide
+
+Every claim must contain a valid claim ID, transaction ID,
+customer ID, claim amount and purchase date.
+
+Error CLM-101 indicates a missing mandatory field.
+The support engineer must identify the missing field
+and request the required information.
+
+Error CLM-102 indicates an invalid transaction ID.
+Verify the transaction against the purchase records.
+
+Error CLM-103 indicates a duplicate claim.
+Check the existing claim records before proceeding.
+
+Claims that fail validation must not proceed to payment.
