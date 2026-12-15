@@ -1,0 +1,19 @@
+Claim Status Guide
+
+A claim can have one of the following statuses:
+
+Submitted: The claim has been received.
+
+Under Review: The claim is being validated.
+
+Approved: The claim has passed validation and review.
+
+Rejected: The claim does not meet the eligibility criteria.
+
+Payment Pending: The claim is approved but payment
+has not been completed.
+
+Completed: The claim payment has been successfully processed.
+
+Claims remaining Under Review for more than 48 hours
+must be escalated to the claims operations team.

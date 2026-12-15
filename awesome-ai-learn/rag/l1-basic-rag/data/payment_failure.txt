@@ -1,0 +1,15 @@
+Claim Payment Troubleshooting Guide
+
+Approved claims are normally processed within 3 business days.
+
+Error PAY-201 indicates invalid payment information.
+Verify the payment details before retrying.
+
+Error PAY-202 indicates a payment gateway timeout.
+Wait for 15 minutes and verify the transaction status.
+
+Error PAY-203 indicates a rejected payment.
+Escalate the issue to the finance support team.
+
+Never retry a payment without checking whether
+the previous transaction was successful.

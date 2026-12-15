@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "question": "What does CLM-103 mean?",
+        "expected_sources": ["claim_validation.txt"],
+        "expected_answer": "CLM-103 indicates a duplicate claim. Check the existing claim records before proceeding."
+    },
+    {
+        "id": 2,
+        "question": "What fields are mandatory for submitting a claim?",
+        "expected_sources": ["claim_validation.txt"],
+        "expected_answer": "Claim ID, transaction ID, customer ID, claim amount and purchase date."
+    },
+    {
+        "id": 3,
+        "question": "What should I do when a payment gateway times out?",
+        "expected_sources": ["payment_failure.txt"],
+        "expected_answer": "Wait for 15 minutes and verify the transaction status."
+    },
+    {
+        "id": 4,
+        "question": "How long does it take to process an approved claim?",
+        "expected_sources": ["payment_failure.txt"],
+        "expected_answer": "3 business days."
+    },
+    {
+        "id": 5,
+        "question": "My claim has been under review for 50 hours. What should I do?",
+        "expected_sources": ["claim_status.txt"],
+        "expected_answer": "Escalate the claim to the claims operations team."
+    },
+    {
+        "id": 6,
+        "question": "What is the difference between Payment Pending and Completed?",
+        "expected_sources": ["claim_status.txt"],
+        "expected_answer": "Payment Pending means the claim is approved but payment is incomplete. Completed means the payment has been successfully processed."
+    },
+    {
+        "id": 7,
+        "question": "How can I recover my locked account?",
+        "expected_sources": ["access_management.txt"],
+        "expected_answer": "Use the self-service password reset portal."
+    },
+    {
+        "id": 8,
+        "question": "I am getting AUTH-403 while accessing the application. What should I do?",
+        "expected_sources": ["access_management.txt"],
+        "expected_answer": "Request the required permissions through the IT access portal."
+    },
+    {
+        "id": 9,
+        "question": "How do I investigate an internal application failure?",
+        "expected_sources": ["application_errors.txt"],
+        "expected_answer": "Check the application logs using the request correlation ID."
+    },
+    {
+        "id": 10,
+        "question": "What should I check when a dependent service times out?",
+        "expected_sources": ["application_errors.txt"],
+        "expected_answer": "Check the availability of dependent services."
+    },
+    {
+        "id": 11,
+        "question": "What is the acknowledgement time for a complete production outage?",
+        "expected_sources": ["incident_escalation.txt"],
+        "expected_answer": "15 minutes."
+    },
+    {
+        "id": 12,
+        "question": "Can an incident involving incorrect payments be closed automatically?",
+        "expected_sources": ["incident_escalation.txt"],
+        "expected_answer": "No. Incidents involving incorrect payments require human review before closure."
+    },
+    {
+        "id": 13,
+        "question": "What should I do when a payment is rejected, and what approval is required before closing an incident involving an incorrect payment?",
+        "expected_sources": [
+            "payment_failure.txt",
+            "incident_escalation.txt"
+        ],
+        "expected_answer": "Escalate the rejected payment to the finance support team. An incident involving an incorrect payment requires human review before closure."
+    },
+    {
+        "id": 14,
+        "question": "Can a claim that failed validation proceed to payment, and how long does payment processing normally take for approved claims?",
+        "expected_sources": [
+            "claim_validation.txt",
+            "payment_failure.txt"
+        ],
+        "expected_answer": "Claims that fail validation must not proceed to payment. Approved claims are normally processed within 3 business days."
+    },
+    {
+        "id": 15,
+        "question": "What is the maximum eligible claim amount?",
+        "expected_sources": [],
+        "expected_answer": "The information is not available in the provided documents."
+    }
+]
