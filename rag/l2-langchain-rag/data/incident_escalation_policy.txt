@@ -1,0 +1,49 @@
+Incident Escalation Policy
+Synthetic training material | Revision 2.0
+
+ES-01 | Priority classification
+P1 is a complete production outage. P2 is a major degradation. P3 is a limited operational issue. P4 is a routine request.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+ES-02 | Acknowledgement targets
+P1: 15 minutes. P2: 30 minutes. P3: 4 hours. P4: 1 business day. These are acknowledgement targets, not resolution deadlines.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+ES-03 | Financial incidents
+Incorrect payments or potential financial loss require human review before closure.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+ES-04 | Closure
+Document root cause and resolution before closure. If root cause is unknown, keep that uncertainty explicit and obtain the required review.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+ES-05 | Claims routing
+Claims under review for more than 48 hours go to claims operations.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+ES-06 | Application routing
+Application issues persisting for more than 30 minutes go to application support.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+ES-07 | Finance routing
+Rejected payments go to finance. Settlement reconciliation cases follow the payment guide.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+ES-08 | Handover
+Record the current owner, incident priority, affected service, evidence and next action.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.

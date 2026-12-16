@@ -1,0 +1,61 @@
+Known Issues Register
+Synthetic training material | Revision 2.0
+
+KI-01 | CLM-103
+Duplicate claim; inspect existing claim records.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-02 | CLM-109
+Aurora regional reconciliation exception; consult claim processing manual.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-03 | PAY-202
+Gateway timeout; consult payment troubleshooting guide before retry.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-04 | PAY-209
+Settlement batch awaiting reconciliation; not a gateway timeout.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-05 | AUTH-401
+Authentication failure; not a permissions failure.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-06 | AUTH-403
+Insufficient permissions; not an expired session.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-07 | AUTH-419
+Expired session; not a missing role.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-08 | APP-503
+Service unavailable; inspect health dashboard.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-09 | APP-504
+Upstream timeout; inspect dependent services.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.
+
+
+KI-10 | APP-508
+Background job delay; inspect queue age and worker health.
+Evidence: record the observed symptom and relevant reference.
+Status: verify the current state before closure.

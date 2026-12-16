@@ -1,0 +1,495 @@
+[
+  {
+    "id": "Q01",
+    "question": "How should CLM-109 be handled in the Aurora region?",
+    "category": "long_document",
+    "answerable": true,
+    "expected_sources": [
+      "claim_processing_manual.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q01-E01",
+        "source": "claim_processing_manual.pdf",
+        "page": 9,
+        "section": "CL-09",
+        "text": "claims marked CLM-109 must be routed to the Regional Reconciliation Desk."
+      },
+      {
+        "evidence_id": "Q01-E02",
+        "source": "claim_processing_manual.pdf",
+        "page": 9,
+        "section": "CL-09",
+        "text": "Attach the settlement batch identifier and the original transaction identifier."
+      }
+    ],
+    "expected_answer": "Route to the Regional Reconciliation Desk and attach the settlement batch identifier and original transaction identifier."
+  },
+  {
+    "id": "Q02",
+    "question": "Which fields are mandatory for a claim?",
+    "category": "direct",
+    "answerable": true,
+    "expected_sources": [
+      "claim_processing_manual.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q02-E01",
+        "source": "claim_processing_manual.pdf",
+        "page": 2,
+        "section": "CL-02",
+        "text": "Every claim requires a claim ID, transaction ID, customer ID, claim amount and purchase date."
+      }
+    ],
+    "expected_answer": "Claim ID, transaction ID, customer ID, claim amount and purchase date."
+  },
+  {
+    "id": "Q03",
+    "question": "How do I investigate a duplicate claim?",
+    "category": "semantic",
+    "answerable": true,
+    "expected_sources": [
+      "claim_processing_manual.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q03-E01",
+        "source": "claim_processing_manual.pdf",
+        "page": 4,
+        "section": "CL-04",
+        "text": "Search existing claim records using the transaction identifier and customer identifier."
+      },
+      {
+        "evidence_id": "Q03-E02",
+        "source": "claim_processing_manual.pdf",
+        "page": 4,
+        "section": "CL-04",
+        "text": "Review the original claim status before deciding whether a new investigation is necessary."
+      }
+    ],
+    "expected_answer": "Search existing claims by transaction and customer identifiers and review the original status."
+  },
+  {
+    "id": "Q04",
+    "question": "What distinguishes payment pending from completed?",
+    "category": "semantic",
+    "answerable": true,
+    "expected_sources": [
+      "claim_processing_manual.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q04-E01",
+        "source": "claim_processing_manual.pdf",
+        "page": 5,
+        "section": "CL-05",
+        "text": "Payment pending means payment has not been confirmed; completed means the payment has been confirmed."
+      }
+    ],
+    "expected_answer": "Pending means payment is unconfirmed; completed means confirmed."
+  },
+  {
+    "id": "Q05",
+    "question": "Can a claim that fails validation proceed to payment?",
+    "category": "direct",
+    "answerable": true,
+    "expected_sources": [
+      "claim_processing_manual.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q05-E01",
+        "source": "claim_processing_manual.pdf",
+        "page": 7,
+        "section": "CL-07",
+        "text": "A claim that fails validation must not proceed to payment."
+      }
+    ],
+    "expected_answer": "No."
+  },
+  {
+    "id": "Q06",
+    "question": "What should I do after PAY-202?",
+    "category": "exact_code",
+    "answerable": true,
+    "expected_sources": [
+      "payment_troubleshooting_guide.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q06-E01",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 3,
+        "section": "PY-03",
+        "text": "Wait 15 minutes and verify the existing transaction status before deciding whether a retry is appropriate."
+      }
+    ],
+    "expected_answer": "Wait 15 minutes and verify existing transaction status before considering retry."
+  },
+  {
+    "id": "Q07",
+    "question": "How do PAY-202 and PAY-209 differ in handling?",
+    "category": "multi_section",
+    "answerable": true,
+    "expected_sources": [
+      "payment_troubleshooting_guide.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q07-E01",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 3,
+        "section": "PY-03",
+        "text": "PAY-202 indicates a payment gateway timeout."
+      },
+      {
+        "evidence_id": "Q07-E02",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 3,
+        "section": "PY-03",
+        "text": "Wait 15 minutes and verify the existing transaction status before deciding whether a retry is appropriate."
+      },
+      {
+        "evidence_id": "Q07-E03",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 7,
+        "section": "PY-07",
+        "text": "PAY-209 indicates that a settlement batch is awaiting reconciliation."
+      },
+      {
+        "evidence_id": "Q07-E04",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 7,
+        "section": "PY-07",
+        "text": "Escalate to finance reconciliation after two business days in that state."
+      }
+    ],
+    "expected_answer": "PAY-202 is a gateway timeout: wait 15 minutes and verify status. PAY-209 is awaiting settlement reconciliation: escalate to finance reconciliation after two business days."
+  },
+  {
+    "id": "Q08",
+    "question": "When is retrying a payment permitted?",
+    "category": "long_document",
+    "answerable": true,
+    "expected_sources": [
+      "payment_troubleshooting_guide.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q08-E01",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 6,
+        "section": "PY-06",
+        "text": "A retry is allowed only when the previous attempt is confirmed unsuccessful and the claim remains eligible."
+      }
+    ],
+    "expected_answer": "Only when the previous attempt is confirmed unsuccessful and the claim remains eligible."
+  },
+  {
+    "id": "Q09",
+    "question": "What should happen when the payment ledger and gateway status disagree?",
+    "category": "semantic",
+    "answerable": true,
+    "expected_sources": [
+      "payment_troubleshooting_guide.pdf"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q09-E01",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 5,
+        "section": "PY-05",
+        "text": "A mismatch requires investigation rather than choosing whichever source reports success."
+      },
+      {
+        "evidence_id": "Q09-E02",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 5,
+        "section": "PY-05",
+        "text": "Record the timestamp of each observation."
+      }
+    ],
+    "expected_answer": "Investigate the mismatch rather than selecting the successful source; record observation timestamps."
+  },
+  {
+    "id": "Q10",
+    "question": "How can I regain access after five unsuccessful login attempts?",
+    "category": "semantic",
+    "answerable": true,
+    "expected_sources": [
+      "access_management_policy.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q10-E01",
+        "source": "access_management_policy.md",
+        "page": null,
+        "section": "AC-05",
+        "text": "Five failed login attempts trigger account lockout."
+      },
+      {
+        "evidence_id": "Q10-E02",
+        "source": "access_management_policy.md",
+        "page": null,
+        "section": "AC-05",
+        "text": "Recover a locked account using the self-service password reset process."
+      }
+    ],
+    "expected_answer": "Five failures lock the account; use self-service password reset."
+  },
+  {
+    "id": "Q11",
+    "question": "How should AUTH-401 and AUTH-403 be handled differently?",
+    "category": "multi_section",
+    "answerable": true,
+    "expected_sources": [
+      "access_management_policy.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q11-E01",
+        "source": "access_management_policy.md",
+        "page": null,
+        "section": "AC-02",
+        "text": "Verify account status and authentication configuration."
+      },
+      {
+        "evidence_id": "Q11-E02",
+        "source": "access_management_policy.md",
+        "page": null,
+        "section": "AC-03",
+        "text": "Request the necessary permissions through the IT access portal."
+      }
+    ],
+    "expected_answer": "Verify account status and authentication configuration for AUTH-401; request permissions via the IT access portal for AUTH-403."
+  },
+  {
+    "id": "Q12",
+    "question": "Should I request additional roles for AUTH-419?",
+    "category": "exact_code",
+    "answerable": true,
+    "expected_sources": [
+      "access_management_policy.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q12-E01",
+        "source": "access_management_policy.md",
+        "page": null,
+        "section": "AC-09",
+        "text": "Start a new authenticated session; do not request additional roles."
+      }
+    ],
+    "expected_answer": "No. Start a new authenticated session."
+  },
+  {
+    "id": "Q13",
+    "question": "What must happen when temporary access expires?",
+    "category": "structure",
+    "answerable": true,
+    "expected_sources": [
+      "access_management_policy.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q13-E01",
+        "source": "access_management_policy.md",
+        "page": null,
+        "section": "AC-07",
+        "text": "Remove access when the approved period ends."
+      }
+    ],
+    "expected_answer": "Remove access when the approved period ends."
+  },
+  {
+    "id": "Q14",
+    "question": "What should I check for APP-500?",
+    "category": "exact_code",
+    "answerable": true,
+    "expected_sources": [
+      "application_troubleshooting.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q14-E01",
+        "source": "application_troubleshooting.md",
+        "page": null,
+        "section": "AP-01",
+        "text": "Inspect application logs using the correlation ID."
+      }
+    ],
+    "expected_answer": "Inspect application logs using the correlation ID."
+  },
+  {
+    "id": "Q15",
+    "question": "What should I investigate when APP-508 occurs?",
+    "category": "exact_code",
+    "answerable": true,
+    "expected_sources": [
+      "application_troubleshooting.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q15-E01",
+        "source": "application_troubleshooting.md",
+        "page": null,
+        "section": "AP-09",
+        "text": "Inspect queue age and worker health."
+      }
+    ],
+    "expected_answer": "Inspect queue age and worker health."
+  },
+  {
+    "id": "Q16",
+    "question": "How do I verify that an application has recovered?",
+    "category": "structure",
+    "answerable": true,
+    "expected_sources": [
+      "application_troubleshooting.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q16-E01",
+        "source": "application_troubleshooting.md",
+        "page": null,
+        "section": "AP-10",
+        "text": "Confirm recovery using a successful representative request and recent error-rate observations."
+      }
+    ],
+    "expected_answer": "Confirm a successful representative request and recent error-rate observations."
+  },
+  {
+    "id": "Q17",
+    "question": "What is the acknowledgement target for a complete production outage?",
+    "category": "multi_section",
+    "answerable": true,
+    "expected_sources": [
+      "incident_escalation_policy.txt"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q17-E01",
+        "source": "incident_escalation_policy.txt",
+        "page": null,
+        "section": "ES-01",
+        "text": "P1 is a complete production outage."
+      },
+      {
+        "evidence_id": "Q17-E02",
+        "source": "incident_escalation_policy.txt",
+        "page": null,
+        "section": "ES-02",
+        "text": "P1: 15 minutes."
+      }
+    ],
+    "expected_answer": "P1, 15 minutes; this is not a resolution deadline."
+  },
+  {
+    "id": "Q18",
+    "question": "A claim has been under review for 50 hours and its support account has AUTH-419. What actions are required?",
+    "category": "multi_document",
+    "answerable": true,
+    "expected_sources": [
+      "claim_processing_manual.pdf",
+      "access_management_policy.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q18-E01",
+        "source": "claim_processing_manual.pdf",
+        "page": 6,
+        "section": "CL-06",
+        "text": "A claim remaining under review for more than 48 hours must be escalated to claims operations."
+      },
+      {
+        "evidence_id": "Q18-E02",
+        "source": "access_management_policy.md",
+        "page": null,
+        "section": "AC-09",
+        "text": "Start a new authenticated session; do not request additional roles."
+      }
+    ],
+    "expected_answer": "Escalate the claim to claims operations and start a new authenticated session without requesting roles."
+  },
+  {
+    "id": "Q19",
+    "question": "An APP-504 incident has persisted for 40 minutes. What should be checked and where should it be escalated?",
+    "category": "multi_section",
+    "answerable": true,
+    "expected_sources": [
+      "application_troubleshooting.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q19-E01",
+        "source": "application_troubleshooting.md",
+        "page": null,
+        "section": "AP-03",
+        "text": "Check dependent service availability."
+      },
+      {
+        "evidence_id": "Q19-E02",
+        "source": "application_troubleshooting.md",
+        "page": null,
+        "section": "AP-04",
+        "text": "An application issue persisting for more than 30 minutes must be escalated to application support."
+      }
+    ],
+    "expected_answer": "Check dependent service availability and escalate to application support."
+  },
+  {
+    "id": "Q20",
+    "question": "A rejected payment coincides with APP-500. What teams or diagnostic actions are required?",
+    "category": "multi_document",
+    "answerable": true,
+    "expected_sources": [
+      "payment_troubleshooting_guide.pdf",
+      "application_troubleshooting.md"
+    ],
+    "expected_evidence": [
+      {
+        "evidence_id": "Q20-E01",
+        "source": "payment_troubleshooting_guide.pdf",
+        "page": 4,
+        "section": "PY-04",
+        "text": "Escalate to the finance team with the claim identifier and transaction reference."
+      },
+      {
+        "evidence_id": "Q20-E02",
+        "source": "application_troubleshooting.md",
+        "page": null,
+        "section": "AP-01",
+        "text": "Inspect application logs using the correlation ID."
+      }
+    ],
+    "expected_answer": "Escalate the rejected payment to finance with claim and transaction references; inspect application logs using the correlation ID."
+  },
+  {
+    "id": "Q21",
+    "question": "What is the maximum eligible claim amount?",
+    "category": "unanswerable",
+    "answerable": false,
+    "expected_sources": [],
+    "expected_evidence": [],
+    "expected_answer": "The knowledge base does not specify a maximum eligible claim amount."
+  },
+  {
+    "id": "Q22",
+    "question": "What is the phone number of the Regional Reconciliation Desk?",
+    "category": "unanswerable",
+    "answerable": false,
+    "expected_sources": [],
+    "expected_evidence": [],
+    "expected_answer": "The knowledge base does not provide a phone number."
+  },
+  {
+    "id": "Q23",
+    "question": "What is the guaranteed resolution deadline for a P1 incident?",
+    "category": "unanswerable",
+    "answerable": false,
+    "expected_sources": [],
+    "expected_evidence": [],
+    "expected_answer": "No guaranteed resolution deadline is specified; 15 minutes is an acknowledgement target."
+  }
+]

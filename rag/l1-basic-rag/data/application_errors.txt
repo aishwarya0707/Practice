@@ -1,0 +1,15 @@
+Claims Application Troubleshooting Guide
+
+Error APP-500 indicates an internal application failure.
+Check the application logs using the request correlation ID.
+
+Error APP-503 indicates that the application service
+is temporarily unavailable.
+
+Verify the service health dashboard before retrying.
+
+Error APP-504 indicates an upstream service timeout.
+Check the availability of dependent services.
+
+If an application error persists for more than 30 minutes,
+escalate the incident to the application support team.
